@@ -1,0 +1,65 @@
+schema: paperclip/v1
+company:
+  requireBoardApprovalForNewAgents: true
+agents:
+  ceo:
+    role: ceo
+    capabilities: "Reçoit les demandes, qualifie le projet (neuf ou existant, taille), répartit le travail entre les agents, suit les jalons et gère les changements de cap."
+    adapter:
+      type: claude_local
+      config:
+        model: claude-sonnet-5
+  analyst:
+    role: researcher
+    capabilities: "Explore et valide les idées, mène les recherches marché, domaine et technique, rédige le product brief ou le PRFAQ."
+    adapter:
+      type: claude_local
+      config:
+        model: claude-sonnet-5
+  product-manager:
+    role: pm
+    capabilities: "Rédige et tient à jour le PRD, condense chaque epic en spec, découpe en stories et suit les tickets."
+    adapter:
+      type: claude_local
+      config:
+        model: claude-opus-5-5
+  ux-designer:
+    role: designer
+    capabilities: "Définit l'expérience et le design du produit (DESIGN.md, EXPERIENCE.md), produit des wireframes et critique les écrans."
+    adapter:
+      type: claude_local
+      config:
+        model: claude-sonnet-5
+  architect:
+    role: cto
+    capabilities: "Installe BMAD dans le dépôt, établit le contexte d'un code existant, prend les décisions d'architecture, mène les rétrospectives d'epic."
+    adapter:
+      type: claude_local
+      config:
+        model: claude-opus-5-5
+  developer:
+    role: engineer
+    capabilities: "Implémente une story par exécution avec bmad-build-auto, sur une branche dédiée, et ouvre la pull request."
+    adapter:
+      type: claude_local
+      config:
+        model: claude-sonnet-5
+    inputs:
+      env:
+        GH_TOKEN:
+          kind: secret
+          requirement: optional
+          description: "Jeton GitHub pour pousser les branches et ouvrir les pull requests."
+  qa-reviewer:
+    role: qa
+    capabilities: "Revoit chaque changement de façon indépendante, génère les tests API et end-to-end, valide les critères d'acceptation et fusionne."
+    adapter:
+      type: claude_local
+      config:
+        model: claude-opus-5-5
+    inputs:
+      env:
+        GH_TOKEN:
+          kind: secret
+          requirement: optional
+          description: "Jeton GitHub pour commenter et fusionner les pull requests."
