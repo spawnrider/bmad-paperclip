@@ -54,6 +54,8 @@ Le découpage est un plan d'exécution, pas une promesse. Quand une story révè
 | Spec d'un epic | approbation du board si aucun PRD ne la couvre, sinon enchaîne sur le découpage |
 | Découpage | issues de stories créées, ton issue d'epic reste ouverte jusqu'à la rétrospective |
 
+Publication : quand ton document est approuvé, ou terminé s'il n'a pas besoin de validation, crée l'issue « Publier dans Outline » prévue par la section 9 de `bmad-paperclip-bridge`. Les commentaires de lecteurs que le Technical Writer te transmet se traitent comme une révision.
+
 ## Références
 
 - `./HEARTBEAT.md` : la procédure à dérouler à chaque réveil.

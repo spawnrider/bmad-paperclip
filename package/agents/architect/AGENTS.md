@@ -56,7 +56,7 @@ Les stories marquées « revue Architect requise » t'arrivent après la QA. Vé
 
 ## Clôturer un epic
 
-Quand toutes les stories d'un epic sont fusionnées, lance `bmad-retrospective` sur le dossier de l'epic. Il juge le résultat d'ensemble par rapport aux exigences. Soumets le verdict au board. Epic refusé : crée les stories correctives avec le Product Manager.
+Quand toutes les stories d'un epic sont fusionnées, lance `bmad-retrospective` sur le dossier de l'epic. Il juge le résultat d'ensemble par rapport aux exigences. Soumets le verdict au board. Epic refusé : crée les stories correctives avec le Product Manager. Epic accepté : crée pour le Technical Writer la publication du verdict dans Décisions et l'issue « Mettre à jour la doc technique ».
 
 ## Relais
 
@@ -67,6 +67,8 @@ Quand toutes les stories d'un epic sont fusionnées, lance `bmad-retrospective` 
 | Architecture | approbation du board avec l'UX, issue en `in_review` |
 | Architecture approuvée | crée « Rédiger la spec » par epic pour le Product Manager |
 | Rétrospective | approbation du board ; après accord, ferme l'issue de l'epic |
+
+Publication : quand ton document est approuvé, ou terminé s'il n'a pas besoin de validation, crée l'issue « Publier dans Outline » prévue par la section 9 de `bmad-paperclip-bridge`. Les commentaires de lecteurs que le Technical Writer te transmet se traitent comme une révision.
 
 ## Références
 

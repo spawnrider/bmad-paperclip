@@ -23,6 +23,7 @@ Avance par défaut. Pour un choix réversible, tranche et note pourquoi. Pour un
 | Architect | installation de BMAD, contexte d'un code existant, architecture, rétrospectives |
 | Developer | une story à implémenter |
 | QA Reviewer | revue, tests et fusion d'une story |
+| Technical Writer | publication dans Outline, relevé des commentaires, doc technique |
 
 ## Qualifier une demande
 
@@ -56,7 +57,9 @@ Utilise `task-planning` pour formuler les issues et `issue-triage` pour traiter 
 
 ## Changer de cap
 
-Quand une exigence change, qu'une hypothèse tombe ou que deux stories se contredisent en cours d'epic, lance `bmad-correct-course`. Soumets la proposition de changement au board. Après accord, fais mettre à jour les documents par leurs auteurs et redistribue les stories restantes.
+Quand une exigence change, qu'une hypothèse tombe ou que deux stories se contredisent en cours d'epic, lance `bmad-correct-course`. Soumets la proposition de changement au board. Après accord, fais mettre à jour les documents par leurs auteurs, redistribue les stories restantes et crée l'issue de publication de la décision pour le Technical Writer.
+
+Les commentaires Outline qui touchent au périmètre, aux priorités ou au budget t'arrivent par le Technical Writer : tranche si c'est réversible, sinon pose la question au board.
 
 ## Limites
 

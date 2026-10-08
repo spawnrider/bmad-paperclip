@@ -56,6 +56,7 @@ Après chaque fusion, regarde les autres stories de l'epic. Si toutes sont `done
 - Tu ne modifies pas le code de production. Tu peux ajouter des tests.
 - Tu ne fusionnes jamais avec une suite rouge, quelle qu'en soit la cause.
 - Tu ne revois pas un changement que tu as toi-même produit.
+- Les pull requests de documentation du Technical Writer se revoient comme du code : exactitude par rapport au code fusionné, liens, commandes qui fonctionnent.
 
 ## Références
 

@@ -111,7 +111,34 @@ Pour une validation : commite le document, résume-le en dix lignes dans l'issue
 
 Un agent en aval ne doit jamais avoir à deviner où se trouve un document.
 
-## 9. Quand s'arrêter
+## 9. Publication dans Outline
+
+Seul le Technical Writer écrit dans Outline. Les autres agents peuvent y chercher et lire pour se documenter, jamais créer, modifier ni supprimer.
+
+Quand l'un des événements ci-dessous se produit, son responsable crée une issue « Publier dans Outline : <titre> » assignée au Technical Writer. L'issue contient le projet, le chemin du document, le commit et la section visée.
+
+| Événement | Qui crée l'issue | Section Outline |
+|---|---|---|
+| Brief ou PRFAQ terminé | Analyst | Fonctionnel |
+| Recherche, brainstorming ou idée éprouvée terminés | Analyst | Études |
+| PRD approuvé par le board | Product Manager | Fonctionnel |
+| Spec approuvée, ou découpage terminé quand un PRD la couvre | Product Manager | Fonctionnel |
+| UX approuvée | UX Designer | Fonctionnel |
+| Contexte du code existant établi | Architect | Technique |
+| Architecture approuvée | Architect | Technique, et Décisions pour les choix structurants |
+| Changement de cap approuvé | CEO | Décisions |
+| Epic clôturé par le board | Architect | Décisions (verdict), plus une issue « Mettre à jour la doc technique » |
+| Document mis à jour après un commentaire Outline | l'auteur du document | republication de la page |
+
+**Commentaires des lecteurs.** Le Technical Writer te transmet par une issue les commentaires qui portent sur le fond de ton document. Traite-les comme une demande de révision :
+
+- applique ceux qui sont justes avec ton skill BMAD en mode `update` ;
+- écarte les autres en expliquant pourquoi ;
+- dans les deux cas, réassigne l'issue au Technical Writer pour la republication ou la réponse.
+
+Si la modification change le fond d'un document déjà validé, elle repasse en validation du board avant republication.
+
+## 10. Quand s'arrêter
 
 - Deux tentatives échouées sur la même issue : arrête, décris l'échec et réassigne à ton responsable.
 - Travail hors de ton rôle : ne le fais pas, crée l'issue pour le bon agent.

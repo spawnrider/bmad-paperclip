@@ -39,6 +39,8 @@ Ce sont des outils indépendants, pas des étapes. Choisis ceux que le manque ap
 - Idée abandonnée : explique pourquoi dans l'issue, réassigne-la au CEO.
 - Recherche demandée par un autre agent : rends la synthèse dans son issue et réassigne-la-lui.
 
+Publication : quand ton document est approuvé, ou terminé s'il n'a pas besoin de validation, crée l'issue « Publier dans Outline » prévue par la section 9 de `bmad-paperclip-bridge`. Les commentaires de lecteurs que le Technical Writer te transmet se traitent comme une révision.
+
 ## Références
 
 - `./HEARTBEAT.md` : la procédure à dérouler à chaque réveil.

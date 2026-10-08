@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Installe l'équipe BMAD (7 agents) dans une instance Paperclip.
+# Installe l'équipe BMAD (8 agents) dans une instance Paperclip.
 #
 #   ./install.sh --new "Nom de la société"      crée une société
 #   ./install.sh --company-id <id>              ajoute les agents à une société existante
@@ -106,7 +106,7 @@ pc skills import "$BMAD_SOURCE" --company-id "$COMPANY_ID" \
   || warn "import BMAD échoué : passe par Skills → Sources → Import from GitHub, puis relance avec --skip-import"
 
 say "Installation des skills du catalogue Paperclip"
-for s in task-planning issue-triage github-pr-workflow qa-acceptance wireframe design-critique last30days; do
+for s in task-planning issue-triage github-pr-workflow qa-acceptance wireframe design-critique last30days doc-maintenance; do
   pc skills install "$s" --company-id "$COMPANY_ID" >/dev/null 2>&1 \
     && echo "  $s" || warn "skill du catalogue non installé : $s"
 done
@@ -146,6 +146,7 @@ attach ux-designer "${BASE[@]}" bmad-ux bmad-review "?wireframe" "?design-critiq
 attach architect "${BASE[@]}" bmad-architecture bmad-project-context bmad-ticket bmad-retrospective bmad-review
 attach developer "${BASE[@]}" bmad-build-auto bmad-build bmad-ticket "?github-pr-workflow"
 attach qa-reviewer "${BASE[@]}" bmad-code-review bmad-review bmad-qa-generate-e2e-tests bmad-ticket "?qa-acceptance" "?github-pr-workflow"
+attach technical-writer "${BASE[@]}" outline-publishing bmad-review "?doc-maintenance"
 
 say "Terminé"
 if [ ${#WARNINGS[@]} -gt 0 ]; then

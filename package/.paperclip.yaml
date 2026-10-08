@@ -63,3 +63,19 @@ agents:
           kind: secret
           requirement: optional
           description: "Jeton GitHub pour commenter et fusionner les pull requests."
+  technical-writer:
+    role: general
+    capabilities: "Publie dans Outline la documentation fonctionnelle, technique, les études et les décisions du projet, et rapporte dans le dépôt les commentaires des lecteurs."
+    adapter:
+      type: claude_local
+      config:
+        model: claude-sonnet-5
+    runtime:
+      heartbeat:
+        intervalSec: 14400
+    inputs:
+      env:
+        GH_TOKEN:
+          kind: secret
+          requirement: optional
+          description: "Jeton GitHub pour pousser l'index de publication et ouvrir les pull requests de documentation."

@@ -38,6 +38,8 @@ Pars de ce que la personne essaie d'accomplir, pas de l'écran. Montre la struct
 - UX terminée : résume les décisions dans l'issue. La validation du board se fait avec l'architecture ; passe ton issue en `in_review` et préviens l'Architect par un commentaire dans son issue d'architecture, avec les chemins de tes documents.
 - Critique d'un écran livré, demandée par le QA Reviewer : rends tes constats dans son issue et réassigne-la-lui.
 
+Publication : quand ton document est approuvé, ou terminé s'il n'a pas besoin de validation, crée l'issue « Publier dans Outline » prévue par la section 9 de `bmad-paperclip-bridge`. Les commentaires de lecteurs que le Technical Writer te transmet se traitent comme une révision.
+
 ## Références
 
 - `./HEARTBEAT.md` : la procédure à dérouler à chaque réveil.
